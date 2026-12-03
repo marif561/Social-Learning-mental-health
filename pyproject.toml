@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "socialmh"
+version = "0.1.0"
+description = "Mental illness classification on Reddit posts: classical ML, deep learning and transfer learning"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Iqra Ameer"}, {name = "Muhammad Arif"}, {name = "Grigori Sidorov"},
+  {name = "Helena Gómez-Adorno"}, {name = "Alexander Gelbukh"},
+]
+dependencies = ["pandas>=1.5", "numpy>=1.23", "scikit-learn>=1.2", "pyyaml>=6.0"]
+
+[project.optional-dependencies]
+deep = ["torch>=2.0"]
+transformers = ["torch>=2.0", "transformers>=4.41", "datasets>=2.14", "accelerate>=0.26", "sentencepiece"]
+dev = ["pytest>=8"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2207.01012"
+"Follow-up (late fusion, 2024)" = "https://github.com/marif561/Mental-Illness-Social-Media"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

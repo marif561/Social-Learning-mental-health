@@ -1,0 +1,12 @@
+# Section 4.2 (stated in the paper)
+layers: 3
+hidden: 64
+epochs: 10
+batch_size: 64
+dropout: 0.001
+# Not stated in the paper
+emb_dim: 128
+lr: 0.001
+max_len: 256
+vocab_size: 30000
+min_freq: 2

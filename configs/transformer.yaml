@@ -1,0 +1,7 @@
+# Section 4.3 names the checkpoints only. These fine-tuning settings are not in the paper.
+lr: 2.0e-5
+epochs: 3
+batch_size: 16
+max_len: 256
+weight_decay: 0.01
+warmup_ratio: 0.06

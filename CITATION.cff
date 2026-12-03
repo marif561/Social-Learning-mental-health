@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Mental Illness Classification on Social Media Texts using Deep Learning and Transfer Learning"
+authors:
+  - family-names: Ameer
+    given-names: Iqra
+  - family-names: Arif
+    given-names: Muhammad
+  - family-names: Sidorov
+    given-names: Grigori
+  - family-names: Gómez-Adorno
+    given-names: Helena
+  - family-names: Gelbukh
+    given-names: Alexander
+preferred-citation:
+  type: article
+  title: "Mental Illness Classification on Social Media Texts using Deep Learning and Transfer Learning"
+  authors:
+    - family-names: Ameer
+      given-names: Iqra
+    - family-names: Arif
+      given-names: Muhammad
+    - family-names: Sidorov
+      given-names: Grigori
+    - family-names: Gómez-Adorno
+      given-names: Helena
+    - family-names: Gelbukh
+      given-names: Alexander
+  journal: "arXiv preprint arXiv:2207.01012"
+  year: 2022
